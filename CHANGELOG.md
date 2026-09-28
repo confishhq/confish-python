@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Bumped dev tooling floors: `pytest>=9.0`, `pytest-httpx>=0.36`, `mypy>=2.0`,
+  `ruff>=0.16`. Runtime dependency (`httpx>=0.27`) is unchanged — it already
+  has no upper bound and resolves to the current `httpx` release.
+- CI: added Python 3.14 to the test matrix and `3.14` to package classifiers;
+  bumped `actions/checkout` to v7 and `actions/setup-python` to v7.
+  `requires-python` (`>=3.10`) is unchanged.
+
 ## 0.3.0 (2026-07-12)
 
 ### Added
